@@ -1,0 +1,9 @@
+torch
+onnx
+onnxruntime
+tensorrt
+opencv-python
+matplotlib
+pandas
+tqdm
+tensorrt

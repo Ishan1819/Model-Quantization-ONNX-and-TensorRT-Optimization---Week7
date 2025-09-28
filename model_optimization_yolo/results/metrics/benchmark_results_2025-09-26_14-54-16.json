@@ -1,0 +1,27 @@
+{
+    "timestamp": "2025-09-26_14-54-16",
+    "device": "cpu",
+    "model": "YOLOv8n",
+    "num_images": 1,
+    "num_iterations": 5,
+    "results": [
+        {
+            "batch_size": 1,
+            "avg_fps": 3.05,
+            "avg_time_per_iteration": 0.33,
+            "total_time": 1.64
+        },
+        {
+            "batch_size": 2,
+            "avg_fps": 3.26,
+            "avg_time_per_iteration": 0.31,
+            "total_time": 1.53
+        },
+        {
+            "batch_size": 4,
+            "avg_fps": 4.35,
+            "avg_time_per_iteration": 0.23,
+            "total_time": 1.15
+        }
+    ]
+}

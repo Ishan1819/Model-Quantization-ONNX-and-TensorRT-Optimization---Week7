@@ -1,0 +1,14 @@
+{
+    "timestamp": "2025-09-26_15-28-40",
+    "model_type": "YOLOv8n",
+    "device": "cpu",
+    "num_images": 1,
+    "num_iterations": 5,
+    "results": {
+        "average_fps": 1.85,
+        "average_time_per_iteration": 0.54,
+        "total_time": 2.7,
+        "average_time_per_image": 0.5151,
+        "std_dev_time_per_image": 0.2726
+    }
+}
